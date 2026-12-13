@@ -1,6 +1,5 @@
 LootJS.modifiers((event) => {
   const tfcRockOresIdsByTag = Block.getTaggedIds("c:ores");
-  //const oreWithoutRock = ["bituminous_coal", "lignite", "halite"];
   const minerals = [
     "gypsum",
     "graphite",

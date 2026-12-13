@@ -7,7 +7,81 @@
 		id: "minecraft:firework_rocket"
 	}
 	id: "096F3D1946A90014"
-	order_index: 8
+	images: [ ]
+	order_index: 7
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			id: "4AD5EC530ECA6E1C"
+			tasks: [{
+				id: "074D7C9A4882AE37"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "10D761F1AA4EB297"
+			tasks: [{
+				id: "3E8E469474A779F3"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			id: "4843CC096AC7704F"
+			tasks: [{
+				id: "024144C7DB226871"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "1051AD432ACC223C"
+			tasks: [{
+				id: "5C2E38F29053D6FD"
+				type: "custom"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			id: "59FA08A35070E463"
+			tasks: [{
+				id: "4F8BECE559BFB8E0"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			id: "0BB0DBA543CAACC6"
+			tasks: [{
+				id: "39B9F4ADCB57730F"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			id: "132375D9004A3090"
+			tasks: [{
+				id: "033D087DF93BB9F1"
+				type: "custom"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			id: "05274BD74487421E"
+			tasks: [{
+				id: "332A85E75144FB99"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+	]
 }

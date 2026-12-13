@@ -10,6 +10,7 @@
 		id: "tfc:metal/sword/wrought_iron"
 	}
 	id: "53823609F0EA3181"
+	images: [ ]
 	order_index: 4
 	quest_links: [ ]
 	quests: [ ]

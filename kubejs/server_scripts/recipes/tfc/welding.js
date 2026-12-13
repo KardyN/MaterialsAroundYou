@@ -1,27 +1,6 @@
 ServerEvents.recipes((event) => {
   let recipes = [
     {
-      first_input: { item: "tfc:metal/ingot/weak_steel" },
-      second_input: { item: "tfc:metal/ingot/steel" },
-      tier: 4,
-      result: { id: "tfc:metal/ingot/high_carbon_black_steel" },
-      id: "may:welding/high_carbon_black_steel",
-    },
-    {
-      first_input: { item: "tfc:metal/ingot/weak_blue_steel" },
-      second_input: { item: "tfc:metal/ingot/steel" },
-      tier: 4,
-      result: { id: "tfc:metal/ingot/high_carbon_blue_steel" },
-      id: "may:welding/high_carbon_blue_steel",
-    },
-    {
-      first_input: { item: "tfc:metal/ingot/weak_red_steel" },
-      second_input: { item: "tfc:metal/ingot/steel" },
-      tier: 4,
-      result: { id: "tfc:metal/ingot/high_carbon_red_steel" },
-      id: "may:welding/high_carbon_red_steel",
-    },
-    {
       first_input: { item: "tfc:metal/ingot/steel" },
       second_input: { item: "tfc:metal/sheet/steel" },
       tier: 4,
@@ -43,11 +22,10 @@ ServerEvents.recipes((event) => {
       id: "may:welding/metal/shears/osmirite",
     },
     {
-      type: "tfc:welding",
       first_input: { tag: "c:ingots/osmirite" },
-      result: { id: "kubejs:metal/double_ingot/osmirite" },
       second_input: { tag: "c:ingots/osmirite" },
       tier: 5,
+      result: { id: "kubejs:metal/double_ingot/osmirite" },
       id: "may:welding/metal/double_ingot/osmirite",
     },
   ];

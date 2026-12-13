@@ -1,0 +1,11 @@
+{
+  "overrides": {
+    "__default_enchanted_books": false,
+    "__default_lingering_potions": false,
+    "__default_potions": false,
+    "__default_pottery_sherds": false,
+    "__default_splash_potions": false,
+    "__default_tipped_arrows": false,
+    "__default_vanilla_colored_shulker_boxes": false
+  }
+}

@@ -7,7 +7,7 @@
     "max_y": -12,
     "project": true,
     "project_offset": true,
-    "size": 35,
+    "size": 128,
     "height": 4,
     "random_name": "halite",
     "blocks": [
@@ -42,7 +42,7 @@
       { "replace": ["tfc:rock/raw/tuff"], "with": [{ "block": "tfc:halite" }] }
     ],
     "indicator": {
-      "rarity": 8,
+      "rarity": 96,
       "depth": 35,
       "underground_rarity": 1,
       "underground_count": 4,

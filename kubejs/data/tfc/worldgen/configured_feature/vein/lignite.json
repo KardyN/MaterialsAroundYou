@@ -7,7 +7,7 @@
     "max_y": -8,
     "project": true,
     "project_offset": true,
-    "size": 40,
+    "size": 128,
     "height": 2,
     "random_name": "lignite",
     "blocks": [
@@ -42,7 +42,7 @@
       { "replace": ["tfc:rock/raw/tuff"], "with": [{ "block": "tfc:lignite" }] }
     ],
     "indicator": {
-      "rarity": 8,
+      "rarity": 96,
       "depth": 35,
       "underground_rarity": 1,
       "underground_count": 4,

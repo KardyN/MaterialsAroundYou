@@ -12,6 +12,7 @@
 		id: "farmersdelight:chicken_sandwich"
 	}
 	id: "0FDE09202F7CF2DD"
+	images: [ ]
 	order_index: 0
 	quest_links: [ ]
 	quests: [

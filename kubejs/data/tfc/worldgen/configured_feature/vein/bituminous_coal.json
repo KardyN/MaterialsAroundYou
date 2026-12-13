@@ -7,7 +7,7 @@
     "max_y": -12,
     "project": true,
     "project_offset": true,
-    "size": 50,
+    "size": 128,
     "height": 3,
     "random_name": "bituminous_coal",
     "blocks": [
@@ -45,7 +45,7 @@
       }
     ],
     "indicator": {
-      "rarity": 8,
+      "rarity": 96,
       "depth": 35,
       "underground_rarity": 1,
       "underground_count": 4,

@@ -24,6 +24,9 @@ ServerEvents.tags("item", (event) => {
   ]);
   event.add("tfc:tools/osmirite", ["kubejs:metal/tuyere/osmirite"]);
   event.add("tfc:tools/composite", ["kubejs:metal/tuyere/composite"]);
+  event.add("tfc:metal/sheet/hastelloy", "kubejs:metal/sheet/hastelloy");
+  event.add("tfc:metal/sheet/tungsten", "kubejs:metal/sheet/tungsten");
+  event.add("tfc:metal/rod/aluminum", "kubejs:metal/rod/aluminum");
 });
 
 ServerEvents.tags("block", (event) => {

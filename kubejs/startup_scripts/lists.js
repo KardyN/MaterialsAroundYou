@@ -148,11 +148,11 @@ global.oreList = [
     color: "#9da3a5",
   },
   {
-    name: "cinnabar",
-    mod: "tfc",
-    sand: "pink",
-    gems: ["pyrite", "opal"],
-    color: "#D63838",
+    name: "erlichmanite",
+    mod: "kubejs",
+    sand: "black",
+    gems: [],
+    color: "#ADBDF5",
   },
 ];
 
@@ -219,6 +219,10 @@ global.powderList = [
   },
   {
     name: "chromite",
+    mod: "kubejs",
+  },
+  {
+    name: "erlichmanite",
     mod: "kubejs",
   },
 ];

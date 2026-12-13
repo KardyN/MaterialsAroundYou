@@ -12,6 +12,17 @@ ServerEvents.recipes((event) => {
       result: { tag: "c:dusts/hop_graphite" },
       id: "may:squeezer/dust_hop_graphite/petcoke",
     },
+    {
+      energy: 6400,
+      fluid: {
+        amount: 200,
+        id: "tfc:olive_oil",
+      },
+      input: {
+        item: "tfc:food/olive",
+      },
+      id: "may:squeezer/olive",
+    },
   ];
 
   recipes.forEach((recipe) => {

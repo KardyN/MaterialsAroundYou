@@ -1,0 +1,29 @@
+{
+	autofocus_id: "66E387BF8818350B"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "advanced_automation"
+	group: "4973B82BE2AB46A8"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "kubejs:large_wooden_gear"
+	}
+	id: "6B2264FA56358166"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["41CDE25983754D7A"]
+		hide_until_deps_complete: false
+		id: "66E387BF8818350B"
+		shape: "gear"
+		size: 1.5d
+		tasks: [{
+			id: "12B10DF4F9A09F7B"
+			item: { count: 1, id: "create:mechanical_arm" }
+			type: "item"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

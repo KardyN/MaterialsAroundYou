@@ -258,5 +258,6 @@
   "block.kubejs.heavy_frame": "Heavy Frame",
   "block.kubejs.chemical_frame": "Chemical Frame",
   "block.kubejs.chemical_engineering": "Chemical Engineering Block",
-  "item.kubejs.powder.cinnabar": "Cinnabar Powder"
+  "item.kubejs.powder.cinnabar": "Cinnabar Powder",
+  "item.kubejs.blend.black_bronze": "Black Bronze Blend"
 }

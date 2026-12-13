@@ -10,7 +10,7 @@ ServerEvents.recipes((event) => {
       result: {
         item: "immersiveengineering:graphite_electrode",
       },
-      id: "may:emtalpress/graphite_electrode",
+      id: "may:metalpress/graphite_electrode",
     },
   ];
 

@@ -1,4 +1,5 @@
 {
+	autofocus_id: "30AD2E71273A3C00"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	disable_toast: true
@@ -8,11 +9,15 @@
 		id: "tfc:rock/loose/andesite"
 	}
 	id: "615435B2725727CF"
+	images: [ ]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["46EC9EF35A235DDA"]
 			id: "66957E1A37C5468C"
+			shape: "gear"
+			size: 1.5d
 			tasks: [
 				{
 					count: 2L
@@ -121,6 +126,12 @@
 		{
 			dependencies: ["30AD2E71273A3C00"]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tfc:textures/gui/book/icons/pit_kiln.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5088FE89AA482117"
 			tasks: [
 				{
@@ -138,6 +149,9 @@
 		}
 		{
 			dependencies: ["5088FE89AA482117"]
+			icon: {
+				id: "tfc:pan/empty"
+			}
 			id: "636C659C4A65C556"
 			rewards: [{
 				count: 4
@@ -414,6 +428,9 @@
 		}
 		{
 			dependencies: ["412981055399DAAA"]
+			icon: {
+				id: "tfc:thatch_bed"
+			}
 			id: "183BAD6A404E9605"
 			tasks: [
 				{

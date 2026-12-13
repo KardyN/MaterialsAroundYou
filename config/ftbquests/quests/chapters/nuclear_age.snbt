@@ -10,7 +10,19 @@
 		id: "immersiveengineering:storage_uranium"
 	}
 	id: "64B63C5FC5BDB7F4"
+	images: [ ]
 	order_index: 6
 	quest_links: [ ]
-	quests: [ ]
+	quests: [{
+		id: "414E8174EC4C9649"
+		shape: "gear"
+		size: 2.0d
+		tasks: [{
+			id: "2BC09A4E06A38E59"
+			item: { count: 1, id: "mekanismgenerators:fission_fuel_assembly" }
+			type: "item"
+		}]
+		x: -0.5d
+		y: 0.0d
+	}]
 }

@@ -1,13 +1,14 @@
 {
+	autofocus_id: "3D534BAD84F020F8"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mining"
 	group: "4973B82BE2AB46A8"
-	hide_quest_until_deps_complete: true
 	icon: {
 		id: "immersiveengineering:pickaxe_steel"
 	}
 	id: "7D99E0460BFAE9F0"
+	images: [ ]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -147,7 +148,6 @@
 				id: "kubejs:metal/pickaxe/composite"
 			}
 			id: "6F3A2D0962A56135"
-			invisible: true
 			tasks: [{
 				id: "01A78A2E764BC97F"
 				item: { count: 1, id: "kubejs:metal/pickaxe/composite" }

@@ -1,4 +1,5 @@
 {
+	autofocus_id: "030F2596BFF2DCD1"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "iron_age"
@@ -10,6 +11,7 @@
 		id: "tfc:metal/ingot/wrought_iron"
 	}
 	id: "613EA7C063B7D4F1"
+	images: [ ]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
@@ -34,7 +36,7 @@
 					type: "item"
 				}
 			]
-			x: 5.5d
+			x: 6.0d
 			y: -0.5d
 		}
 		{
@@ -45,7 +47,7 @@
 				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/ingot/pig_iron" }
 				type: "item"
 			}]
-			x: 9.5d
+			x: 9.0d
 			y: -0.5d
 		}
 		{
@@ -69,14 +71,11 @@
 				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/ingot/high_carbon_steel" }
 				type: "item"
 			}]
-			x: 11.0d
+			x: 10.5d
 			y: -0.5d
 		}
 		{
-			dependencies: [
-				"29C744A139B0170E"
-				"0E47B42D4FBE6480"
-			]
+			dependencies: ["29C744A139B0170E"]
 			icon: {
 				components: {
 					"tfc:heat": { }
@@ -127,7 +126,7 @@
 				item: { count: 1, id: "create:basin" }
 				type: "item"
 			}]
-			x: 5.5d
+			x: 6.0d
 			y: 1.0d
 		}
 		{
@@ -138,7 +137,7 @@
 				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/ingot/wrought_iron" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 4.5d
 			y: -0.5d
 		}
 		{
@@ -253,6 +252,19 @@
 			}]
 			x: 9.0d
 			y: 2.5d
+		}
+		{
+			dependencies: ["41CDE25983754D7A"]
+			id: "78B2903E4AC70550"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "2FEA3B3EEC195EC7"
+				item: { count: 1, id: "minecraft:spyglass" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -2.0d
 		}
 	]
 }

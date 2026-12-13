@@ -7,4 +7,5 @@ ServerEvents.tags("item", (event) => {
   event.add("c:double_ingots/osmirite", "kubejs:metal/double_ingot/osmirite");
   event.add("c:sheets", "kubejs:metal/sheet/osmirite");
   event.add("c:sheets/osmirite", "kubejs:metal/sheet/osmirite");
+  event.add("c:rods/aluminum", "kubejs:metal/rod/aluminum");
 });

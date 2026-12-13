@@ -6,7 +6,7 @@
     "min_y": -64,
     "max_y": -45,
     "near_lava": true,
-    "size": 18,
+    "size": 32,
     "height": 5,
     "random_name": "sulfur",
     "blocks": [
@@ -48,7 +48,7 @@
       }
     ],
     "indicator": {
-      "rarity": 8,
+      "rarity": 16,
       "depth": 35,
       "underground_rarity": 1,
       "underground_count": 4,

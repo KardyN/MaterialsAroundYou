@@ -14,6 +14,7 @@
 		id: "tfc:food/wheat"
 	}
 	id: "667EF740D374A9B2"
+	images: [ ]
 	order_index: 3
 	quest_links: [ ]
 	quests: [
@@ -446,6 +447,12 @@
 		}
 		{
 			dependencies: ["3C22F23867AB0AFC"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tfc:textures/gui/book/icons/pit_kiln.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7DC26004B2D800A9"
 			x: -2.0d
 			y: 0.0d
@@ -731,7 +738,6 @@
 			y: 10.5d
 		}
 		{
-			dependencies: ["13F48469301627C2"]
 			id: "0856F166D8DCD855"
 			shape: "gear"
 			size: 2.0d
@@ -758,7 +764,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["13F48469301627C2"]
 			id: "02DE14F0E3F5083A"
 			tasks: [{
 				id: "44A084E3BBB8B376"
@@ -860,7 +865,6 @@
 			y: 12.0d
 		}
 		{
-			dependencies: ["13F48469301627C2"]
 			id: "43D1B5A5E07B09E3"
 			tasks: [{
 				id: "1DECB8ED995D813D"
@@ -880,15 +884,6 @@
 			}]
 			x: 6.5d
 			y: 13.5d
-		}
-		{
-			id: "5798472270BB4A96"
-			tasks: [{
-				id: "5FB7A3F96A3FA6E5"
-				type: "custom"
-			}]
-			x: -3.0d
-			y: 4.0d
 		}
 	]
 }

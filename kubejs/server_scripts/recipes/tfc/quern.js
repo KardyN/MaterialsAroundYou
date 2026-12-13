@@ -12,6 +12,16 @@ ServerEvents.recipes((event) => {
     },
     {
       ingredient: {
+        item: "tfc:ore/cinnabar",
+      },
+      result: {
+        id: "minecraft:redstone",
+        count: 3,
+      },
+      id: "may:quern/cinnabar",
+    },
+    {
+      ingredient: {
         item: "immersivepetroleum:petcoke",
       },
       result: {
@@ -19,6 +29,16 @@ ServerEvents.recipes((event) => {
         count: 3,
       },
       id: "may:quern/petcoke",
+    },
+    {
+      ingredient: {
+        item: "immersiveengineering:coal_coke",
+      },
+      result: {
+        id: "tfc:powder/coke",
+        count: 3,
+      },
+      id: "may:quern/coke",
     },
     {
       ingredient: {

@@ -10,6 +10,7 @@
 		id: "ftbquests:custom_icon"
 	}
 	id: "7C06954096A65B2D"
+	images: [ ]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -138,7 +139,7 @@
 				id: "1AFDA6372E63F21A"
 				type: "custom"
 			}]
-			x: 1.0d
+			x: 1.5d
 			y: 3.5d
 		}
 	]

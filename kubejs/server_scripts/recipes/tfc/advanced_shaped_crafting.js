@@ -3,6 +3,17 @@ ServerEvents.recipes((event) => {
     {
       pattern: ["AAA", "ABA", "AAA"],
       key: {
+        A: { tag: "c:rods/aluminum" },
+        B: { tag: "c:tools/hammer" },
+      },
+      input_column: 2,
+      remainder: { modifiers: [{ type: "tfc:damage_crafting_remainder" }] },
+      result: { id: "kubejs:super_light_frame" },
+      id: "may:advanced_shaped/super_light_frame",
+    },
+    {
+      pattern: ["AAA", "ABA", "AAA"],
+      key: {
         A: { tag: "c:rods/steel" },
         B: { tag: "c:tools/hammer" },
       },
@@ -25,13 +36,35 @@ ServerEvents.recipes((event) => {
     {
       pattern: ["AAA", "ABA", "AAA"],
       key: {
+        A: { tag: "c:rods/tungsten" },
+        B: { tag: "c:tools/hammer" },
+      },
+      input_column: 2,
+      remainder: { modifiers: [{ type: "tfc:damage_crafting_remainder" }] },
+      result: { id: "kubejs:super_heavy_frame" },
+      id: "may:advanced_shaped/super_heavy_frame",
+    },
+    {
+      pattern: ["AAA", "ABA", "AAA"],
+      key: {
+        A: { tag: "c:rods/hastelloy" },
+        B: { tag: "c:tools/hammer" },
+      },
+      input_column: 2,
+      remainder: { modifiers: [{ type: "tfc:damage_crafting_remainder" }] },
+      result: { id: "kubejs:inert_frame" },
+      id: "may:advanced_shaped/inert_frame",
+    },
+    {
+      pattern: ["AAA", "ABA", "AAA"],
+      key: {
         A: { tag: "c:rods/stainless_steel" },
         B: { tag: "c:tools/hammer" },
       },
       input_column: 2,
       remainder: { modifiers: [{ type: "tfc:damage_crafting_remainder" }] },
-      result: { id: "kubejs:chemical_frame" },
-      id: "may:advanced_shaped/chemical_frame",
+      result: { id: "kubejs:sturdy_frame" },
+      id: "may:advanced_shaped/sturdy_frame",
     },
   ];
 

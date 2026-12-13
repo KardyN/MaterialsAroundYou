@@ -1,4 +1,5 @@
 {
+	autofocus_id: "040D411E1996731C"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "ores_processing"
@@ -10,14 +11,20 @@
 		id: "tfc:ore/rich_tetrahedrite"
 	}
 	id: "672DA51081B4C28C"
+	images: [ ]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["29B54FAB02DE3E0D"]
+			dependencies: [
+				"29B54FAB02DE3E0D"
+				"69930AE8AB9A750E"
+			]
+			icon: {
+				id: "tfc:quern"
+			}
 			id: "040D411E1996731C"
-			shape: "gear"
-			size: 1.5d
+			size: 1.0d
 			tasks: [
 				{
 					id: "3DEB08BAE33D0837"
@@ -31,178 +38,89 @@
 				}
 			]
 			x: -6.0d
-			y: -2.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["22CEBF4458C8E6A9"]
+			icon: {
+				id: "tfc:wood/sluice/ash"
+			}
 			id: "13769A224ED6A325"
 			tasks: [{
 				id: "757EDDD23883877E"
 				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: -2.0d
+			x: -6.0d
+			y: -0.5d
 		}
 		{
-			dependencies: ["040D411E1996731C"]
+			dependencies: [
+				"040D411E1996731C"
+				"57FF2BBEE9235F8B"
+				"31DCEAAD514F73A8"
+			]
+			dependency_requirement: "one_completed"
 			id: "22CEBF4458C8E6A9"
 			tasks: [{
 				id: "408C0CF343A624ED"
 				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: -4.5d
-			y: -2.0d
+			x: -6.0d
+			y: -1.5d
 		}
 		{
-			dependencies: ["13769A224ED6A325"]
+			dependencies: [
+				"13769A224ED6A325"
+				"585DC68B52746A67"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "tfc:powder/native_copper"
+			}
 			id: "6E1399D1E455E2CB"
 			tasks: [{
 				id: "3049007F956F0C11"
 				item: { components: { "ftbquests:missing_item": "itemfilters:and" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: -1.5d
-			y: -2.0d
+			x: -6.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["4D5B990EA4CE47EA"]
+			icon: {
+				id: "kubejs:briquette/native_copper"
+			}
 			id: "2E787B4424D3F01D"
 			tasks: [{
 				id: "08FB08F589B9734F"
 				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: -1.5d
-			y: -5.0d
+			x: -9.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["6E1399D1E455E2CB"]
+			icon: {
+				id: "kubejs:pile/native_copper"
+			}
 			id: "4D5B990EA4CE47EA"
 			tasks: [{
 				id: "5DA193CA4C736DC2"
 				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: -1.5d
-			y: -3.5d
-		}
-		{
-			dependencies: [
-				"69751D73CC834A6A"
-				"3CB5CB6BED5AC720"
-			]
-			id: "60ED534800A2168D"
-			tasks: [
-				{
-					id: "29D32D65FB826C0A"
-					item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-				{
-					id: "7AE57ADE188021C7"
-					item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-			]
-			x: -7.0d
-			y: 2.5d
-		}
-		{
-			dependencies: ["040D411E1996731C"]
-			id: "2BD4DFB1CCCB03E2"
-			tasks: [{
-				id: "1325C1803E2871F2"
-				item: { count: 1, id: "minecraft:paper" }
-				type: "item"
-			}]
-			x: -6.5d
-			y: -0.5d
-		}
-		{
-			dependencies: ["040D411E1996731C"]
-			id: "1293EE67D4CCBB86"
-			tasks: [{
-				id: "01BFA4F82313DE86"
-				item: { count: 1, id: "tfc:glue" }
-				type: "item"
-			}]
-			x: -5.5d
-			y: -0.5d
-		}
-		{
-			dependencies: [
-				"2BD4DFB1CCCB03E2"
-				"1293EE67D4CCBB86"
-			]
-			id: "69751D73CC834A6A"
-			tasks: [{
-				id: "4141862E0A35F1E2"
-				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: -6.0d
+			x: -8.0d
 			y: 1.0d
 		}
 		{
-			dependencies: ["4E15271405C037C6"]
-			id: "0E47B42D4FBE6480"
-			tasks: [{
-				id: "3FB87E985B30282F"
-				item: { count: 1, id: "tfc:crucible" }
-				type: "item"
-			}]
-			x: 3.0d
-			y: -2.0d
-		}
-		{
-			dependencies: ["6E1399D1E455E2CB"]
+			dependencies: ["4130A504CF50ACE3"]
 			icon: {
-				components: {
-					"tfc:heat": { }
-				}
-				id: "tfc:kaolin_clay"
+				id: "tfc:ceramic/ingot_mold"
 			}
-			id: "0D459C0CC21CF528"
-			tasks: [
-				{
-					id: "4C9B500F3182B898"
-					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:kaolin_clay" }
-					type: "item"
-				}
-				{
-					id: "0DC1A567DE268795"
-					item: { count: 1, id: "tfc:powder/kaolinite" }
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["6E1399D1E455E2CB"]
-			icon: {
-				id: "tfc:ore/graphite"
-			}
-			id: "0D5D250D7D353B29"
-			tasks: [
-				{
-					id: "632B3B806E21CE70"
-					item: { count: 1, id: "tfc:ore/graphite" }
-					type: "item"
-				}
-				{
-					id: "436FF0EA6415BD6C"
-					item: { count: 1, id: "tfc:powder/graphite" }
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: -2.5d
-		}
-		{
-			dependencies: ["0E47B42D4FBE6480"]
 			id: "75B3CD020A4C68A7"
 			tasks: [
 				{
@@ -221,173 +139,375 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: -0.5d
+			x: -6.0d
+			y: 5.0d
+		}
+		{
+			id: "195773BCBF990DC0"
+			tasks: [{
+				id: "410C7A1BCEC4BF91"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:ore/rich_native_copper" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["195773BCBF990DC0"]
+			id: "52FD4D1991C96419"
+			tasks: [{
+				id: "3253622DA3729F38"
+				item: { count: 1, id: "tfc:stone/hammer/sedimentary" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["195773BCBF990DC0"]
+			hide_until_deps_complete: true
+			id: "265BB47AFB2539BD"
+			tasks: [{
+				id: "57A3DF1F92AC0ED4"
+				item: { count: 1, id: "create:crushing_wheel" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -5.5d
 		}
 		{
 			dependencies: [
-				"25DC366C64A4CE4B"
-				"0C55A28662800481"
+				"52FD4D1991C96419"
+				"265BB47AFB2539BD"
+				"7D7F6D0B077EBB5A"
 			]
-			icon: {
-				id: "immersiveengineering:coke_oven"
-			}
-			id: "36F2106C10C58AB8"
+			dependency_requirement: "one_completed"
+			id: "69930AE8AB9A750E"
 			tasks: [{
-				id: "5266F09D6E53463D"
-				type: "checkmark"
-			}]
-			x: 1.5d
-			y: 1.0d
-		}
-		{
-			dependencies: ["36F2106C10C58AB8"]
-			id: "6ACF90697DC24FAB"
-			tasks: [{
-				count: 64L
-				id: "54AF81642D8F7080"
-				item: { count: 1, id: "minecraft:charcoal" }
+				id: "79F8B81812177FB4"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:ore/small_native_copper" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: 2.5d
+			x: -6.0d
+			y: -4.0d
 		}
 		{
-			dependencies: ["29B54FAB02DE3E0D"]
-			icon: {
-				components: {
-					"tfc:heat": { }
-				}
-				id: "tfc:metal/chisel/copper"
-			}
-			id: "3CB5CB6BED5AC720"
+			dependencies: ["69930AE8AB9A750E"]
+			hide_until_deps_complete: true
+			id: "57FF2BBEE9235F8B"
 			tasks: [{
-				id: "5853E335E56D7835"
-				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				id: "60D4E60887A3BFF1"
+				item: { count: 1, id: "create:millstone" }
 				type: "item"
 			}]
-			x: -8.0d
-			y: 1.0d
+			x: -7.0d
+			y: -3.0d
 		}
 		{
-			dependencies: ["36F2106C10C58AB8"]
-			id: "60BAE5EEBFE24BF3"
+			dependencies: ["69930AE8AB9A750E"]
+			hide_until_deps_complete: true
+			id: "31DCEAAD514F73A8"
 			tasks: [{
-				id: "03055DFA3ACA7005"
-				item: { count: 1, id: "immersiveengineering:coal_coke" }
+				id: "29EF741DF7F4C758"
+				item: { count: 1, id: "immersivegeology:ballmill" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 2.5d
+			x: -5.0d
+			y: -3.0d
 		}
 		{
-			dependencies: ["60ED534800A2168D"]
-			id: "72CB48B63E15378F"
+			dependencies: ["22CEBF4458C8E6A9"]
+			hide_until_deps_complete: true
+			id: "585DC68B52746A67"
 			tasks: [{
-				id: "1DB6F3047AEB653C"
-				item: { count: 1, id: "tfc:trip_hammer" }
+				id: "307AE1BD95534376"
+				item: { count: 1, id: "immersivegeology:gravity_separator" }
 				type: "item"
 			}]
-			x: -6.5d
+			x: -7.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["195773BCBF990DC0"]
+			hide_until_deps_complete: true
+			id: "7D7F6D0B077EBB5A"
+			tasks: [{
+				id: "726B31F3997B3F1B"
+				item: { count: 1, id: "immersiveengineering:crusher" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"500C1BC19135992E"
+				"676E34A41C98C89E"
+				"21AEC832370D280A"
+				"4D1B496024E3D5DB"
+			]
+			dependency_requirement: "one_completed"
+			id: "4130A504CF50ACE3"
+			tasks: [{
+				id: "7EE8C61E5B35A568"
+				item: { count: 1, id: "tfc:bucket/metal/copper" }
+				type: "item"
+			}]
+			x: -6.0d
 			y: 4.0d
 		}
 		{
-			dependencies: ["4E15271405C037C6"]
+			dependencies: ["6E1399D1E455E2CB"]
+			hide_until_deps_complete: true
 			icon: {
-				id: "tfc:ceramic/fire_brick"
+				components: {
+					"ftbquests:icon": "tfc:block/devices/bloomery/on"
+				}
+				id: "ftbquests:custom_icon"
 			}
-			id: "0C55A28662800481"
-			tasks: [
-				{
-					id: "637822B3F4EEC0E8"
-					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:ceramic/unfired_fire_brick" }
-					type: "item"
-				}
-				{
-					count: 35L
-					id: "6601377430DE7DE4"
-					item: { count: 1, id: "tfc:ceramic/fire_brick" }
-					type: "item"
-				}
-				{
-					count: 27L
-					id: "6A98FC4F000AE1E0"
-					item: { count: 1, id: "tfc:fire_bricks" }
-					type: "item"
-				}
-				{
-					id: "5F340E76FDF3B3F9"
-					item: { count: 1, id: "immersiveengineering:hammer" }
-					type: "item"
-				}
-			]
-			x: 1.5d
-			y: -0.5d
-		}
-		{
-			dependencies: ["13769A224ED6A325"]
-			id: "30012D2317220B76"
+			id: "08C34DBB6901CDF6"
 			tasks: [{
-				id: "0EC48F5461C7C57A"
-				type: "checkmark"
-			}]
-			x: -3.0d
-			y: -0.5d
-		}
-		{
-			dependencies: [
-				"0D459C0CC21CF528"
-				"0D5D250D7D353B29"
-			]
-			id: "4E15271405C037C6"
-			tasks: [{
-				id: "1328F46836D4B944"
-				item: { count: 1, id: "tfc:fire_clay" }
+				id: "0192F99DC6198965"
+				item: { count: 1, id: "tfc:bloomery" }
 				type: "item"
 			}]
-			x: 1.5d
+			x: -8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6E1399D1E455E2CB"]
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"ftbquests:icon": "tfc:block/devices/blast_furnace/side_lit"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "500C1BC19135992E"
+			tasks: [{
+				id: "74D012E7F6B09960"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:blast_furnace" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6E1399D1E455E2CB"]
+			hide_until_deps_complete: true
+			id: "5BC14A22D989A23B"
+			tasks: [{
+				id: "5FE6E39075077537"
+				item: { count: 1, id: "immersivegeology:rotary_kiln" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6E1399D1E455E2CB"]
+			hide_until_deps_complete: true
+			id: "075DF57C3875BBE5"
+			tasks: [{
+				id: "6B70D19BCFE8072E"
+				item: { count: 1, id: "immersivegeology:reverberation_furnace" }
+				type: "item"
+			}]
+			x: -2.5d
 			y: -2.0d
 		}
 		{
-			dependencies: ["60ED534800A2168D"]
-			id: "5C581D3F6EC1BEBB"
+			dependencies: ["7098DC364B1C145C"]
+			hide_until_deps_complete: true
+			id: "1AB006877F602A93"
 			tasks: [{
-				id: "15ACE6CDC9E57815"
-				type: "checkmark"
+				id: "227E8BBD8F3CAC18"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/anvil/copper" }
+				type: "item"
 			}]
-			x: -7.5d
-			y: 4.0d
+			x: -8.5d
+			y: 5.0d
 		}
 		{
 			dependencies: [
-				"76655C5D9C25D6EC"
-				"69751D73CC834A6A"
+				"1AB006877F602A93"
+				"75B3CD020A4C68A7"
+				"19ECE71EC6221BF0"
 			]
+			dependency_requirement: "one_completed"
+			id: "26EE1A51A6A38C74"
+			tasks: [{
+				id: "1DDB4C41955505B7"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/ingot/copper" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"5BC14A22D989A23B"
+				"075DF57C3875BBE5"
+			]
+			dependency_requirement: "one_completed"
+			id: "60721E9FF16B8A51"
+			tasks: [{
+				id: "3AD019B98D6EBBCE"
+				item: { count: 1, id: "immersivegeology:slag_chalcopyrite" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["60721E9FF16B8A51"]
+			hide_until_deps_complete: true
+			id: "6F4421F8722FE574"
+			tasks: [{
+				id: "26FC5479EF4CC01E"
+				item: { count: 1, id: "immersivegeology:gravity_separator" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["60721E9FF16B8A51"]
+			hide_until_deps_complete: true
+			id: "7A37DDF644116750"
+			tasks: [{
+				id: "2E9738F3A10A7794"
+				item: { count: 1, id: "immersivegeology:small_chemical_reactor" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["74BCEA49E51FE748"]
+			hide_until_deps_complete: true
+			id: "37169A838C61F14D"
+			tasks: [{
+				id: "69F9ABD099F8CA31"
+				item: { count: 1, id: "immersivegeology:pelletizer" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["37169A838C61F14D"]
+			hide_until_deps_complete: true
+			id: "5F5EA1A3DD2642FD"
+			tasks: [{
+				id: "00ACD42CD33B3A43"
+				item: { count: 1, id: "immersivegeology:pellet_cuprite" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["08C34DBB6901CDF6"]
+			hide_until_deps_complete: true
+			id: "7098DC364B1C145C"
+			tasks: [{
+				id: "7B3E856D33F63F2B"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:raw_iron_bloom" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6F4421F8722FE574"]
+			hide_until_deps_complete: true
 			icon: {
-				id: "create:millstone"
+				id: "immersivegeology:metal_oxide_lead"
 			}
-			id: "3A7DEAFE74B527F1"
-			shape: "gear"
-			size: 1.5d
-			tasks: [
-				{
-					id: "62237CB168E1F51B"
-					item: { count: 1, id: "create:shaft" }
-					type: "item"
-				}
-				{
-					id: "3DFC3CD36C414045"
-					item: { count: 1, id: "create:cogwheel" }
-					type: "item"
-				}
-				{
-					id: "0495B91CD767AD83"
-					item: { count: 1, id: "create:millstone" }
-					type: "item"
-				}
+			id: "74BCEA49E51FE748"
+			tasks: [{
+				id: "4418A41EF6CF9ECB"
+				item: { count: 1, id: "immersivegeology:metal_oxide_vanadium" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6E1399D1E455E2CB"]
+			hide_until_deps_complete: true
+			id: "19ECE71EC6221BF0"
+			tasks: [{
+				id: "3A459D92F47EC332"
+				item: { count: 1, id: "immersiveengineering:arc_furnace" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5F5EA1A3DD2642FD"
+				"6E1399D1E455E2CB"
 			]
-			x: -5.0d
-			y: 2.5d
+			dependency_requirement: "one_completed"
+			hide_until_deps_complete: true
+			id: "676E34A41C98C89E"
+			tasks: [{
+				id: "0EBEC123562034D8"
+				item: { count: 1, id: "immersivegeology:bulk_blast_furnace" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7A37DDF644116750"]
+			hide_until_deps_complete: true
+			id: "4C52390E2D749A14"
+			tasks: [{
+				id: "0B871A20D1788890"
+				item: { count: 1, id: "immersivegeology:clean_flask_hydrochloric_acid_copper" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4C52390E2D749A14"]
+			hide_until_deps_complete: true
+			id: "1A22B9CCED77BFB0"
+			tasks: [{
+				id: "2F0DC51857290E9B"
+				item: { count: 1, id: "immersivegeology:crystallizer" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1A22B9CCED77BFB0"]
+			hide_until_deps_complete: true
+			id: "21AEC832370D280A"
+			tasks: [{
+				id: "6076FB2AC0049865"
+				item: { count: 1, id: "immersivegeology:crystal_copper" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6E1399D1E455E2CB"]
+			id: "4D1B496024E3D5DB"
+			tasks: [{
+				id: "61158533D950ED91"
+				item: { count: 1, id: "tfc:crucible" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 2.0d
 		}
 	]
 }

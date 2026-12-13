@@ -1,0 +1,15 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "astronomy"
+	group: "4973B82BE2AB46A8"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:spyglass"
+	}
+	id: "3803D0242861115B"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [ ]
+}

@@ -1,0 +1,27 @@
+{
+	autofocus_id: "35F3AEC235CC61CF"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "digital_automation"
+	group: "4973B82BE2AB46A8"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "ae2:item_cell_housing"
+	}
+	id: "51ED15A9092290E9"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [{
+		id: "35F3AEC235CC61CF"
+		shape: "gear"
+		size: 2.0d
+		tasks: [{
+			id: "121DA5486B24ED8F"
+			item: { count: 1, id: "ae2:controller" }
+			type: "item"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

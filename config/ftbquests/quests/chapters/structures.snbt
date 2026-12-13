@@ -1,0 +1,25 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "structures"
+	group: "4973B82BE2AB46A8"
+	icon: {
+		components: {
+			"ftbquests:icon": "ftblibrary:icons/globe"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "43D6A0F05721FA5B"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [{
+		id: "73434692FEF445B3"
+		tasks: [{
+			id: "07456EDC2CC81AD2"
+			type: "custom"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

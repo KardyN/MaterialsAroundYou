@@ -15,57 +15,48 @@
 		id: "ftbquests:custom_icon"
 	}
 	id: "097D56C3B930F2B6"
-	order_index: 2
+	images: [ ]
+	order_index: 1
 	quest_links: [ ]
 	quests: [
-		{
-			id: "1D05FD2F398DB37E"
-			tasks: [{
-				id: "519C4BC94A75232C"
-				item: { components: { "ftbquests:missing_item": "itemfilters:or" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: -0.5d
-			y: -1.5d
-		}
-		{
-			dependencies: ["46EC9EF35A235DDA"]
-			id: "6BE00EB7B28338F2"
-			tasks: [{
-				id: "530FCEB6B0770ED9"
-				type: "custom"
-			}]
-			x: -3.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["6BE00EB7B28338F2"]
-			id: "13F48469301627C2"
-			tasks: [{
-				id: "3C0EC21CF4EF646F"
-				type: "custom"
-			}]
-			x: -3.0d
-			y: 0.0d
-		}
-		{
-			id: "1407604CA40BA83F"
-			tasks: [{
-				id: "4C05F479C79DCCAE"
-				item: { components: { "ftbquests:missing_item": "itemfilters:or" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: -0.5d
-			y: 0.0d
-		}
 		{
 			id: "52BF5F926D314F95"
 			tasks: [{
 				id: "2C0A3913875CCB18"
 				type: "custom"
 			}]
-			x: -1.5d
-			y: -2.5d
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			id: "0D0FC02103976043"
+			invisible: true
+			tasks: [{
+				id: "286CAABB39B7458A"
+				item: { count: 1, id: "tfc:powder/sulfur" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "2B9F5394D5841305"
+			invisible: true
+			optional: true
+			tasks: [
+				{
+					id: "49D3EFE5419E9F2D"
+					item: { count: 1, id: "tfc:powder/native_gold" }
+					type: "item"
+				}
+				{
+					id: "2275A05D5A024AEA"
+					item: { count: 1, id: "tfc:powder/native_silver" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
 		}
 	]
 }

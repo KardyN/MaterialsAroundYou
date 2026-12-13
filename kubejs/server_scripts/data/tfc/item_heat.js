@@ -6,6 +6,12 @@ const itemHeatList = [
     welding_temperature: 368,
   },
   {
+    ingredient: { item: "kubejs:blend/black_bronze" },
+    heat_capacity: 2.857143,
+    forging_temperature: 642,
+    welding_temperature: 856,
+  },
+  {
     ingredient: { tag: "may:blooms" },
     heat_capacity: 2.857,
   },

@@ -38,4 +38,14 @@ LootJS.lootTables((event) => {
         pool.addEntry(LootEntry.of(`kubejs:pile/${sand}_sand`));
       });
   });
+  event.create("may:panning/cinnabar").createPool((pool) => {
+    pool.addEntry(
+      LootEntry.group(
+        LootEntry.of("minecraft:redstone"),
+        LootEntry.of("minecraft:redstone").randomChance(0.8),
+        LootEntry.of("minecraft:redstone").randomChance(0.4),
+        LootEntry.of("minecraft:redstone").randomChance(0.2)
+      )
+    );
+  });
 });

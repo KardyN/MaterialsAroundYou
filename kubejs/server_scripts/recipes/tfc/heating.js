@@ -7,6 +7,12 @@ ServerEvents.recipes((event) => {
       id: "may:heating/andesite_alloy",
     },
     {
+      ingredient: { item: "kubejs:blend/black_bronze" },
+      result_fluid: { id: "tfc:metal/black_bronze", amount: 20 },
+      temperature: 1070,
+      id: "may:heating/blend/black_bronze",
+    },
+    {
       ingredient: { item: "tfc:kaolin_clay" },
       result_item: { id: "tfc:powder/kaolinite" },
       temperature: 500,

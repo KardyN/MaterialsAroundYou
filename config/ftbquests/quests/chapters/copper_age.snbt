@@ -1,4 +1,5 @@
 {
+	autofocus_id: "023378E10A023AFE"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "copper_age"
@@ -10,6 +11,7 @@
 		id: "tfc:metal/ingot/bronze"
 	}
 	id: "6F18CDD52B46A03E"
+	images: [ ]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
@@ -27,7 +29,7 @@
 				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/anvil/copper" }
 				type: "item"
 			}]
-			x: 3.5d
+			x: 4.5d
 			y: 0.5d
 		}
 		{
@@ -38,7 +40,7 @@
 				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/hammer/copper" }
 				type: "item"
 			}]
-			x: -1.0d
+			x: 1.5d
 			y: 0.5d
 		}
 		{
@@ -49,7 +51,7 @@
 				item: { components: { "ftbquests:missing_item": "itemfilters:and" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: 0.5d
+			x: 2.5d
 			y: 0.5d
 		}
 		{
@@ -70,7 +72,7 @@
 				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/double_ingot/copper" }
 				type: "item"
 			}]
-			x: 2.0d
+			x: 3.5d
 			y: 0.5d
 		}
 		{
@@ -85,8 +87,8 @@
 				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:powder/flux" }
 				type: "item"
 			}]
-			x: 0.5d
-			y: -1.0d
+			x: 2.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["29B54FAB02DE3E0D"]
@@ -96,11 +98,17 @@
 				item: { count: 1, id: "minecraft:charcoal" }
 				type: "item"
 			}]
-			x: 0.5d
-			y: 2.0d
+			x: 2.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["6FE2992AEE98301E"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tfc:block/devices/charcoal_forge/7"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1170062E1DCC047B"
 			tasks: [
 				{
@@ -116,8 +124,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 2.0d
+			x: 3.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["7BE56F33FA2FF720"]
@@ -127,8 +135,8 @@
 				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: -1.0d
+			x: 1.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["29B54FAB02DE3E0D"]
@@ -144,8 +152,8 @@
 				item: { components: { "ftbquests:missing_item": "itemfilters:or" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: -1.5d
+			x: 4.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["62523937EBCC53BF"]
@@ -158,7 +166,7 @@
 				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 4.5d
 			y: -3.5d
 		}
 		{
@@ -169,7 +177,7 @@
 				item: { count: 1, id: "tfc:wooden_bucket" }
 				type: "item"
 			}]
-			x: 2.5d
+			x: 3.5d
 			y: -2.5d
 		}
 		{
@@ -191,7 +199,7 @@
 				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: 2.5d
+			x: 3.5d
 			y: -4.5d
 		}
 		{
@@ -225,11 +233,17 @@
 					type: "item"
 				}
 			]
-			x: 6.5d
+			x: 7.0d
 			y: 0.5d
 		}
 		{
 			dependencies: ["76142216D24338FE"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tfc:block/devices/bloomery/on"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "023378E10A023AFE"
 			tasks: [
 				{
@@ -248,7 +262,7 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
+			x: 5.5d
 			y: 0.5d
 		}
 		{
@@ -277,14 +291,15 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
+			x: 8.5d
 			y: 0.5d
 		}
 		{
 			dependencies: [
 				"392D0D2BE9080CCF"
-				"367311D0BC54F698"
+				"27B7798304AD5DF3"
 			]
+			dependency_requirement: "one_completed"
 			icon: {
 				components: {
 					"tfc:heat": { }
@@ -292,7 +307,7 @@
 				id: "tfc:metal/ingot/wrought_iron"
 			}
 			id: "034F982B448DCCBE"
-			shape: "gear"
+			shape: "hexagon"
 			size: 1.5d
 			tasks: [
 				{
@@ -311,8 +326,8 @@
 					type: "item"
 				}
 			]
-			x: 9.5d
-			y: 2.0d
+			x: 10.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["11E09B425935ABFE"]
@@ -342,7 +357,7 @@
 				type: "item"
 			}]
 			x: 6.5d
-			y: 2.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["1170062E1DCC047B"]
@@ -352,8 +367,8 @@
 				item: { count: 1, id: "tfc:crucible" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 2.0d
+			x: 5.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["29B54FAB02DE3E0D"]
@@ -368,11 +383,14 @@
 				id: "023D0F289A900000"
 				type: "checkmark"
 			}]
-			x: -2.5d
+			x: 0.5d
 			y: 0.5d
 		}
 		{
 			dependencies: ["5719E48BB80CC88A"]
+			icon: {
+				id: "tfc:quern"
+			}
 			id: "17527074CEFB9B75"
 			tasks: [
 				{
@@ -386,8 +404,8 @@
 					type: "item"
 				}
 			]
-			x: 0.5d
-			y: 3.5d
+			x: 1.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["17527074CEFB9B75"]
@@ -399,8 +417,8 @@
 				item: { count: 1, id: "tfc:powder/charcoal" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 3.5d
+			x: 2.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["11E09B425935ABFE"]
@@ -410,8 +428,8 @@
 				item: { components: { "ftbquests:missing_item": "itemfilters:and" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: -5.5d
+			x: 4.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["7BE56F33FA2FF720"]
@@ -421,8 +439,8 @@
 				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/chisel/copper" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: 2.0d
+			x: 0.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["469B4B63209610CE"]
@@ -434,8 +452,56 @@
 				item: { components: { "tfc:heat": { } }, count: 1, id: "create:andesite_alloy" }
 				type: "item"
 			}]
-			x: 8.0d
+			x: 8.5d
 			y: -1.0d
+		}
+		{
+			dependencies: ["76142216D24338FE"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"tfc:heat": { }
+				}
+				id: "tfc:metal/anvil/black_bronze"
+			}
+			id: "27B7798304AD5DF3"
+			invisible: true
+			optional: true
+			tasks: [
+				{
+					id: "2CB72038E37C7499"
+					item: { count: 1, id: "tfc:powder/native_gold" }
+					type: "item"
+				}
+				{
+					id: "79E7CEBAAE4F20EE"
+					item: { count: 1, id: "tfc:powder/native_silver" }
+					type: "item"
+				}
+				{
+					id: "57176AFA43C4129E"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "kubejs:blend/black_bronze" }
+					type: "item"
+				}
+				{
+					id: "2B81FAD4B106BD2A"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/ingot/black_bronze" }
+					type: "item"
+				}
+				{
+					count: 7L
+					id: "7F8B979331F1561C"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/double_ingot/black_bronze" }
+					type: "item"
+				}
+				{
+					id: "3B6A4EB6939FE52E"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/anvil/black_bronze" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 1.5d
 		}
 	]
 }

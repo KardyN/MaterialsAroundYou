@@ -14,9 +14,21 @@ ServerEvents.tags("item", (event) => {
   event.add("may:stripped_log", /.+stripped_log.*/);
   event.add("may:spindle", [/kubejs:metal\/spindle\/.+/, "tfc:spindle"]);
   event.add("may:locometal", [/^railways:.*locometal.*$/]);
-  event.add("may:carved_pumpkin", [/^firmalife:carved_pumpkin.*$/]);
-  event.add("may:warning_sign", [/^immersiveengineering:warning_sign.*$/]);
-  event.add("may:alabaster", [/^tfc:alabaster.*$/]);
+  event.add("may:carved_pumpkin", [
+    /^firmalife:carved_pumpkin.*$/,
+    /^firmalife:lit_pumpkin.*$/,
+  ]);
+  event.add("may:warning_signs", [/^immersiveengineering:warning_sign.*$/]);
+  event.add("may:plaster", [/^tfc:alabaster.*$/]);
+  event.add("may:wattle", [/^tfc:.*wattle.*$/]);
+  event.add("may:book_cover_material", [
+    "#c:leathers",
+    "farmersdelight:canvas",
+    "create:cardboard",
+  ]);
+  event.add("may:corals", /^.*coral.*$/);
+  event.add("may:spawn_eggs", /^.*:.*spawn_egg.*$/);
+  event.add("may:candles", /^tfc:candle.*$/);
 
   // Makes_X_Dye
   event.add("may:makes_white_dye", [

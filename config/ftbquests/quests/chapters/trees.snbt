@@ -8,11 +8,11 @@
 		id: "tfc:wood/sapling/oak"
 	}
 	id: "1E0AB5800B80C05C"
+	images: [ ]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "6DC3146D536C3674"
 			tasks: [{
 				id: "0E96AC6DB6334BEE"
@@ -23,7 +23,6 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "0E754B105DEF406E"
 			tasks: [{
 				id: "1D06D41B5E1285A9"
@@ -34,7 +33,6 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "5552196FB9DBBCB3"
 			tasks: [{
 				id: "7DC31EB4C8AB57D8"
@@ -45,7 +43,6 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "1126B9E05D2725F0"
 			tasks: [{
 				id: "3AC79702E793C02D"
@@ -56,7 +53,6 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "00DB78D12ABAA876"
 			tasks: [{
 				id: "583E208412715201"
@@ -67,7 +63,6 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "193B79548EFEABEF"
 			tasks: [{
 				id: "72C02D9B5B90531F"
@@ -78,7 +73,6 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "656018799621FF56"
 			tasks: [{
 				id: "74894725D3EEBE73"
@@ -89,7 +83,6 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "7EAE0D652F552C57"
 			tasks: [{
 				id: "52399829E038483C"
@@ -100,7 +93,6 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "15E2D07A9838CF4B"
 			tasks: [{
 				id: "38DA22CB16500D93"
@@ -111,7 +103,6 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "7A03FFAA1626B368"
 			tasks: [{
 				id: "356A4B149B7AB0AD"
@@ -122,7 +113,6 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "13B815AC2AE94F0F"
 			tasks: [{
 				id: "39DAC5C3961A19EE"
@@ -133,7 +123,6 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "63B192A0ACB66196"
 			tasks: [{
 				id: "394247D46D71ED79"
@@ -144,7 +133,6 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "759CADC632FC1438"
 			tasks: [{
 				id: "40D371C5F95F3738"
@@ -155,7 +143,6 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "35E5B1934916A9D9"
 			tasks: [{
 				id: "4F3C4BD19E1C32D7"
@@ -166,7 +153,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "54FD1953E2992EFF"
 			tasks: [{
 				id: "5596B019B7D45416"
@@ -177,7 +163,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "47916EAC3A8FCA48"
 			tasks: [{
 				id: "2FD528E75C41B783"
@@ -188,7 +173,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "51A533811699476C"
 			tasks: [{
 				id: "455165B00D3D84E7"
@@ -199,7 +183,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "27854FBF57D4FF47"
 			tasks: [{
 				id: "0E8727A5AEDCFA7D"
@@ -210,7 +193,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "678DA62F2D9D28D7"
 			tasks: [{
 				id: "17ADDA42EB0D5FE0"
@@ -221,7 +203,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "59F658BF503EC614"
 			tasks: [{
 				id: "43F2B6C94D939CAB"
@@ -232,7 +213,6 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "6607EC2BF54A9A9E"
 			tasks: [{
 				id: "2F2F10AAC9AF6B3D"
@@ -243,7 +223,6 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "5CBD5A05B2A85CEA"
 			tasks: [{
 				id: "06D62B33FD829196"
@@ -254,7 +233,6 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "5A2F41D3224469CD"
 			tasks: [{
 				id: "376D0E65670A59E7"
@@ -265,7 +243,6 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "3C819B98A8ED5B62"
 			tasks: [{
 				id: "5318C32E271985A6"
@@ -276,7 +253,6 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["1407604CA40BA83F"]
 			id: "5FDC6B4A1C02F59C"
 			tasks: [{
 				id: "3B552AB1BAA0F542"

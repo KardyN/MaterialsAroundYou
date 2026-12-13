@@ -9,12 +9,10 @@ StartupEvents.registry("item", (event) => {
       .create(`dirty_dust/${ore.name}`)
       .texture("layer0", `kubejs:item/dirty_dust/${ore.name}`)
       .texture("layer1", "kubejs:item/dirty_dust/overlay");
-    ore.name != "cinnabar" &&
-      event.create(`pile/${ore.name}`).texture(`kubejs:item/pile/${ore.name}`);
-    ore.name != "cinnabar" &&
-      event
-        .create(`briquette/${ore.name}`)
-        .texture(`kubejs:item/briquette/${ore.name}`);
+    event.create(`pile/${ore.name}`).texture(`kubejs:item/pile/${ore.name}`);
+    event
+      .create(`briquette/${ore.name}`)
+      .texture(`kubejs:item/briquette/${ore.name}`);
   });
 
   global.sandColors.forEach((color) => {
@@ -26,7 +24,9 @@ StartupEvents.registry("item", (event) => {
   event.create("powder/chromite").texture("kubejs:item/powder/chromite");
   event.create("powder/cryolite").texture("kubejs:item/powder/cryolite");
   event.create("powder/petcoke").texture("kubejs:item/powder/petcoke");
-  event.create("powder/cinnabar").texture("kubejs:item/powder/cinnabar");
+  event
+    .create("powder/erlichmanite")
+    .texture("kubejs:item/powder/erlichmanite");
 
   event
     .create("ore/small_erlichmanite")
@@ -108,18 +108,22 @@ StartupEvents.registry("item", (event) => {
     .create("kubejs:metal/sheet/osmirite")
     .rarity("epic")
     .texture("kubejs:item/metal/sheet/osmirite");
-  event.create("kubejs:vacuum_tube_logic_board");
   event.create("kubejs:small_motor");
+  event.create("kubejs:step_motor");
+  event.create("kubejs:large_motor");
+  event.create("kubejs:high_speed_motor");
+  event.create("kubejs:high_temperature_motor");
+  event.create("kubejs:wrought_iron_nails");
   event.create("kubejs:metal/double_sheet/electrum");
   event.create("kubejs:metal/double_sheet/constantan");
   event.create("kubejs:metal/double_sheet/aluminum");
   event.create("kubejs:metal/double_sheet/lead");
   event.create("kubejs:metal/double_sheet/uranium");
-  event.create("kubejs:metal/rod/electrum");
-  event.create("kubejs:metal/rod/constantan");
   event.create("kubejs:metal/rod/aluminum");
-  event.create("kubejs:metal/rod/lead");
-  event.create("kubejs:metal/rod/uranium");
+  event.create("kubejs:metal/rod/cobalt");
+  event.create("kubejs:metal/sheet/hastelloy");
+  event.create("kubejs:metal/sheet/tungsten");
+  event.create("kubejs:blend/black_bronze");
 
   /*****************************************************************************
    * Registering osmirite tools

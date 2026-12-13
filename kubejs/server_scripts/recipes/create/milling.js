@@ -61,12 +61,6 @@ ServerEvents.recipes((event) => {
       id: "may:milling/sylvite",
     },
     {
-      ingredients: [{ item: "tfc:ore/cinnabar" }],
-      result: "kubejs:dirty_dust/cinnabar",
-      count: 1,
-      id: "may:milling/cinnabar",
-    },
-    {
       ingredients: [{ item: "firmalife:food/red_grapes" }],
       result: "firmalife:food/smashed_red_grapes",
       count: 1,
@@ -89,6 +83,12 @@ ServerEvents.recipes((event) => {
       result: "tfc:powder/flux",
       count: 6,
       id: "may:milling/borax",
+    },
+    {
+      ingredients: [{ item: "tfc:ore/cinnabar" }],
+      result: "minecraft:redstone",
+      count: 4,
+      id: "may:milling/cinnabar",
     },
     {
       ingredients: [{ item: "tfc:ore/graphite" }],
@@ -128,6 +128,12 @@ ServerEvents.recipes((event) => {
       processing_time: 100,
       results: [{ count: 4, id: "kubejs:powder/petcoke" }],
       id: "may:milling/petcoke",
+    },
+    {
+      ingredients: [{ item: "immersiveengineering:coal_coke" }],
+      processing_time: 100,
+      results: [{ count: 4, id: "tfc:powder/coke" }],
+      id: "may:milling/coke",
     },
   ];
 
@@ -217,21 +223,20 @@ ServerEvents.recipes((event) => {
   });
 
   global.oreList.forEach((ore) => {
-    ore.name != "cinnabar" &&
-      recipes.push({
-        ingredients: [
-          {
-            item: `${ore.mod}:ore/small_${ore.name}`,
-          },
-        ],
-        results: [
-          {
-            count: 1,
-            id: `kubejs:dirty_dust/${ore.name}`,
-          },
-        ],
-        id: `may:milling/${ore.name}`,
-      });
+    recipes.push({
+      ingredients: [
+        {
+          item: `${ore.mod}:ore/small_${ore.name}`,
+        },
+      ],
+      results: [
+        {
+          count: 1,
+          id: `kubejs:dirty_dust/${ore.name}`,
+        },
+      ],
+      id: `may:milling/${ore.name}`,
+    });
   });
 
   recipes.forEach((recipe) => {

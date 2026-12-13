@@ -128,7 +128,6 @@
     "solar_drier": true,
     "pot": true,
     "oven_bottom": true,
-    "fruit_tree_sapling": true,
     "jarbnet": true,
     "hanger": true
   },
@@ -144,6 +143,8 @@
     "bloom": true,
     "frog": true,
     "vane": true,
+    "camel": true,
+    "armadillo": true,
     "sapling": true,
     "rabbit": true,
     "composter": true,
@@ -154,6 +155,7 @@
     "ocelot": true,
     "candle_cake": true,
     "horse": true,
+    "scraping": true,
     "clutch": true,
     "calendar_clock": true,
     "animal": true,
@@ -165,6 +167,8 @@
     "blast_furnace": true,
     "creative_motor": true,
     "quern": true,
+    "lobster_trap": true,
+    "buoy": true,
     "pit_kiln_above": true,
     "hot_poured_glass": true,
     "gearbox": true,
@@ -201,5 +205,8 @@
     "fluid": true,
     "energy": true,
     "tooltip_renderer": true
+  },
+  "waystones": {
+    "waystone": true
   }
 }

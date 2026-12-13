@@ -19,8 +19,23 @@
 		passive: 4000
 	}
 	pause_game: true
+	presets: {
+		goal: {
+			shape: "hexagon"
+			size: 2.0d
+		}
+		info: {
+			shape: "gear"
+			size: 1.0d
+		}
+		normal: {
+			shape: "square"
+			size: 1.0d
+		}
+	}
 	progression_mode: "linear"
 	show_lock_icons: false
+	suppress_all_autoclaiming: true
 	verify_on_load: false
 	version: 13
 }

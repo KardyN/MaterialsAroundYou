@@ -1,0 +1,256 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "simple_automation"
+	group: "4973B82BE2AB46A8"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "kubejs:wooden_gear"
+	}
+	id: "10955A4A1E4BB008"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "635BCD5DE0A3B89E"
+			tasks: [{
+				id: "77666576AA00CF47"
+				type: "custom"
+			}]
+			x: -10.0d
+			y: -8.0d
+		}
+		{
+			id: "30012D2317220B76"
+			tasks: [{
+				id: "0EC48F5461C7C57A"
+				type: "checkmark"
+			}]
+			x: -9.0d
+			y: -8.0d
+		}
+		{
+			id: "2BD4DFB1CCCB03E2"
+			tasks: [{
+				id: "1325C1803E2871F2"
+				item: { count: 1, id: "minecraft:paper" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: -7.0d
+		}
+		{
+			id: "1293EE67D4CCBB86"
+			tasks: [{
+				id: "01BFA4F82313DE86"
+				item: { count: 1, id: "tfc:glue" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"2BD4DFB1CCCB03E2"
+				"1293EE67D4CCBB86"
+			]
+			id: "69751D73CC834A6A"
+			tasks: [{
+				id: "4141862E0A35F1E2"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -5.5d
+		}
+		{
+			icon: {
+				components: {
+					"tfc:heat": { }
+				}
+				id: "tfc:kaolin_clay"
+			}
+			id: "0D459C0CC21CF528"
+			tasks: [
+				{
+					id: "4C9B500F3182B898"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:kaolin_clay" }
+					type: "item"
+				}
+				{
+					id: "0DC1A567DE268795"
+					item: { count: 1, id: "tfc:powder/kaolinite" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: -7.0d
+		}
+		{
+			icon: {
+				id: "tfc:ore/graphite"
+			}
+			id: "0D5D250D7D353B29"
+			tasks: [
+				{
+					id: "632B3B806E21CE70"
+					item: { count: 1, id: "tfc:ore/graphite" }
+					type: "item"
+				}
+				{
+					id: "436FF0EA6415BD6C"
+					item: { count: 1, id: "tfc:powder/graphite" }
+					type: "item"
+				}
+			]
+			x: -8.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["29B54FAB02DE3E0D"]
+			icon: {
+				components: {
+					"tfc:heat": { }
+				}
+				id: "tfc:metal/chisel/copper"
+			}
+			id: "3CB5CB6BED5AC720"
+			tasks: [{
+				id: "5853E335E56D7835"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"69751D73CC834A6A"
+				"3CB5CB6BED5AC720"
+			]
+			id: "60ED534800A2168D"
+			tasks: [
+				{
+					id: "29D32D65FB826C0A"
+					item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "7AE57ADE188021C7"
+					item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: -9.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["60ED534800A2168D"]
+			id: "72CB48B63E15378F"
+			tasks: [{
+				id: "1DB6F3047AEB653C"
+				item: { count: 1, id: "tfc:trip_hammer" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["60ED534800A2168D"]
+			id: "5C581D3F6EC1BEBB"
+			tasks: [{
+				id: "15ACE6CDC9E57815"
+				type: "checkmark"
+			}]
+			x: -9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4E15271405C037C6"]
+			icon: {
+				id: "tfc:ceramic/fire_brick"
+			}
+			id: "0C55A28662800481"
+			tasks: [
+				{
+					id: "637822B3F4EEC0E8"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:ceramic/unfired_fire_brick" }
+					type: "item"
+				}
+				{
+					count: 35L
+					id: "6601377430DE7DE4"
+					item: { count: 1, id: "tfc:ceramic/fire_brick" }
+					type: "item"
+				}
+				{
+					count: 27L
+					id: "6A98FC4F000AE1E0"
+					item: { count: 1, id: "tfc:fire_bricks" }
+					type: "item"
+				}
+				{
+					id: "5F340E76FDF3B3F9"
+					item: { count: 1, id: "immersiveengineering:hammer" }
+					type: "item"
+				}
+			]
+			x: -7.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"25DC366C64A4CE4B"
+				"0C55A28662800481"
+			]
+			icon: {
+				id: "immersiveengineering:coke_oven"
+			}
+			id: "36F2106C10C58AB8"
+			tasks: [{
+				id: "5266F09D6E53463D"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["36F2106C10C58AB8"]
+			id: "6ACF90697DC24FAB"
+			tasks: [{
+				count: 64L
+				id: "54AF81642D8F7080"
+				item: { count: 1, id: "minecraft:charcoal" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["36F2106C10C58AB8"]
+			id: "60BAE5EEBFE24BF3"
+			tasks: [{
+				id: "03055DFA3ACA7005"
+				item: { count: 1, id: "immersiveengineering:coal_coke" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"0D459C0CC21CF528"
+				"0D5D250D7D353B29"
+			]
+			id: "4E15271405C037C6"
+			tasks: [{
+				id: "1328F46836D4B944"
+				item: { count: 1, id: "tfc:fire_clay" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -5.5d
+		}
+	]
+}

@@ -5,7 +5,7 @@
     "density": 0.6,
     "min_y": -70,
     "max_y": 10,
-    "size": 18,
+    "size": 24,
     "random_name": "cinnabar",
     "blocks": [
       {
@@ -26,7 +26,7 @@
       }
     ],
     "indicator": {
-      "rarity": 8,
+      "rarity": 12,
       "depth": 35,
       "underground_rarity": 1,
       "underground_count": 4,
